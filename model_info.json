@@ -1,0 +1,19 @@
+{
+    "feature_names": [
+        "alpha",
+        "delta",
+        "u",
+        "g",
+        "r",
+        "i",
+        "z",
+        "redshift"
+    ],
+    "classes": [
+        "GALAXY",
+        "QSO",
+        "STAR"
+    ],
+    "test_accuracy": 0.9689499735832214,
+    "test_loss": 0.1008976623415947
+}

@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stellar Classification</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Stellar Classification</h1>
+
+    <p>Enter astronomical measurements to predict the object class.</p>
+
+    {% if error %}
+        <div class="error">{{ error }}</div>
+    {% endif %}
+
+    <form method="POST">
+
+        <label>Alpha</label>
+        <input type="number" step="any" name="alpha" required>
+
+        <label>Delta</label>
+        <input type="number" step="any" name="delta" required>
+
+        <label>u</label>
+        <input type="number" step="any" name="u" required>
+
+        <label>g</label>
+        <input type="number" step="any" name="g" required>
+
+        <label>r</label>
+        <input type="number" step="any" name="r" required>
+
+        <label>i</label>
+        <input type="number" step="any" name="i" required>
+
+        <label>z</label>
+        <input type="number" step="any" name="z" required>
+
+        <label>Redshift</label>
+        <input type="number" step="any" name="redshift" required>
+
+        <button type="submit">Predict Classification</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
